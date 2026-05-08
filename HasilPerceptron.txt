@@ -1,0 +1,45 @@
+Masalah OR dengan Perceptron
+----------------------------
+Input :
+[[ 1  1]
+ [ 1 -1]
+ [-1  1]
+ [-1 -1]]
+Target:
+[[ 1]
+ [ 1]
+ [ 1]
+ [-1]]
+Bobot awal : [0. 0.]
+Bias awal  : 0.0
+Learning rate: 1e-06
+Max Epoch    : 20
+
+Epoch 1/20
+-----
+Input: [1 1], Target: 1, Predict: 1, Error: 0, Bobot: [0. 0.], Bias: 0.0
+Input: [ 1 -1], Target: 1, Predict: 1, Error: 0, Bobot: [0. 0.], Bias: 0.0
+Input: [-1  1], Target: 1, Predict: 1, Error: 0, Bobot: [0. 0.], Bias: 0.0
+Input: [-1 -1], Target: -1, Predict: 1, Error: -2, Bobot: [2.e-06 2.e-06], Bias: -2e-06
+Sum Square Error (SSE): 4
+
+Epoch 2/20
+-----
+Input: [1 1], Target: 1, Predict: 1, Error: 0, Bobot: [2.e-06 2.e-06], Bias: -2e-06
+Input: [ 1 -1], Target: 1, Predict: -1, Error: 2, Bobot: [4.e-06 0.e+00], Bias: 0.0
+Input: [-1  1], Target: 1, Predict: -1, Error: 2, Bobot: [2.e-06 2.e-06], Bias: 2e-06
+Input: [-1 -1], Target: -1, Predict: -1, Error: 0, Bobot: [2.e-06 2.e-06], Bias: 2e-06
+Sum Square Error (SSE): 8
+
+Epoch 3/20
+-----
+Input: [1 1], Target: 1, Predict: 1, Error: 0, Bobot: [2.e-06 2.e-06], Bias: 2e-06
+Input: [ 1 -1], Target: 1, Predict: 1, Error: 0, Bobot: [2.e-06 2.e-06], Bias: 2e-06
+Input: [-1  1], Target: 1, Predict: 1, Error: 0, Bobot: [2.e-06 2.e-06], Bias: 2e-06
+Input: [-1 -1], Target: -1, Predict: -1, Error: 0, Bobot: [2.e-06 2.e-06], Bias: 2e-06
+Sum Square Error (SSE): 0
+
+Pelatihan berhenti karena SSE mencapai target (0).
+
+Bobot akhir: [2.e-06 2.e-06]
+Bias akhir : 2e-06
